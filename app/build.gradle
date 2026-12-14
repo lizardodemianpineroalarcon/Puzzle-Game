@@ -4,11 +4,11 @@ plugins {
 }
 
 android {
-    namespace 'com.tuusuario.blockblast'
+    namespace 'com.puzzlegame.app'
     compileSdk 35
 
     defaultConfig {
-        applicationId 'com.tuusuario.blockblast'
+        applicationId 'com.puzzlegame.app'
         minSdk 26
         targetSdk 35
         versionCode 1
